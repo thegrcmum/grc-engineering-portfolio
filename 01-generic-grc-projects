@@ -1,0 +1,13 @@
+├── 01-generic-grc-projects/
+│   │
+│   ├── family-risk-management/
+│   │   ├── README.md
+│   │   ├── data/
+│   │   ├── scripts/
+│   │   └── reports/
+│   │
+│   ├── compliance-evidence-collector/
+│   │
+│   ├── control-review-workflow/
+│   │
+│   └── powerbi-dashboard/
